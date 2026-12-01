@@ -3,14 +3,15 @@
   "id": "ui-test-phone-v2",
   "title": "捡手机",
   "description": "仅用于界面测试，不含剧情",
-  "revision": 2,
+  "revision": 10,
   "phone": {
     "owner": "机主",
     "date": "2026-10-25",
     "time": "09:41",
     "battery": 94,
     "network": "5G",
-    "wallpaper": "apple-wwdc26"
+    "wallpaper": "apple-wwdc26",
+    "passcode": "1116"
   },
   "installedApps": [
     "appstore",
@@ -90,9 +91,16 @@
   "contacts": [
     {
       "id": "test-contact",
-      "name": "测试联系人",
+      "name": "川页可可",
       "phone": "",
       "bio": "这是一条测试内容。"
+    },
+    {
+      "id": "wechat-maoge",
+      "name": "毛哥",
+      "phone": "",
+      "avatar": "",
+      "bio": ""
     }
   ],
   "chats": [
@@ -115,16 +123,19 @@
     {
       "id": "test-chat-wechat",
       "app": "wechat",
-      "title": "测试会话",
+      "title": "川页可可",
       "participants": [
         "owner",
         "test-contact"
       ],
       "messages": [
         {
-          "id": "test-message-wechat",
-          "body": "这是一条测试消息。",
-          "senderId": "test-contact"
+          "id": "wechat-chat-message-chuanyekeke",
+          "body": "我明天回来",
+          "senderId": "test-contact",
+          "title": "",
+          "time": "21:30",
+          "read": false
         }
       ]
     },
@@ -242,6 +253,25 @@
           "id": "test-reply-kakao",
           "body": "这是一条测试回复。",
           "senderId": "owner"
+        }
+      ]
+    },
+    {
+      "id": "wechat-chat-maoge",
+      "app": "wechat",
+      "title": "毛哥",
+      "participants": [
+        "owner",
+        "wechat-maoge"
+      ],
+      "messages": [
+        {
+          "id": "wechat-message-maoge",
+          "title": "",
+          "body": "出来耍啊恩仔",
+          "senderId": "wechat-maoge",
+          "time": "21:35",
+          "read": false
         }
       ]
     }
@@ -380,11 +410,14 @@
     "weather": [
       {
         "id": "test-item-weather",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
+        "title": "重庆",
+        "body": "雾霾",
         "sender": "测试用户",
         "kind": "text",
-        "meta": {}
+        "meta": {
+          "locationLabel": "城市",
+          "condition": "雾霾"
+        }
       }
     ],
     "wallet": [
@@ -440,10 +473,10 @@
     "weibo": [
       {
         "id": "test-item-weibo",
-        "title": "测试内容",
-        "body": "这是一条测试内容。",
-        "sender": "测试用户",
-        "kind": "text",
+        "title": "今天重庆天气好差",
+        "body": "今天重庆天气好差",
+        "sender": "哭泣企鹅",
+        "kind": "post",
         "meta": {}
       }
     ],
@@ -691,9 +724,54 @@
         "title": "测试内容",
         "body": "这是一条测试内容。"
       }
+    ],
+    "wechat": [
+      {
+        "id": "wechat-message-chuanyekeke",
+        "title": "川页可可",
+        "body": "我明天回来",
+        "sender": "川页可可",
+        "time": "21:30",
+        "kind": "text",
+        "read": false,
+        "meta": {},
+        "avatar": "",
+        "media": "",
+        "comments": [],
+        "likes": 0,
+        "outgoing": false,
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "richText": ""
+      },
+      {
+        "id": "wechat-item-maoge",
+        "title": "毛哥",
+        "body": "出来耍啊恩仔",
+        "sender": "毛哥",
+        "time": "21:35",
+        "kind": "text",
+        "read": false,
+        "meta": {},
+        "avatar": "",
+        "media": "",
+        "comments": [],
+        "likes": 0,
+        "outgoing": false,
+        "hidden": false,
+        "unlock": "",
+        "password": "",
+        "folder": "",
+        "favorite": false,
+        "richText": ""
+      }
     ]
   },
   "variables": {},
   "events": [],
   "tests": []
 }
+
